@@ -1,5 +1,5 @@
 
-# This document explains the instructions to run the DeepDIG project
+## This document explains the instructions to run the DeepDIG project
 
 ## Initialization
 
