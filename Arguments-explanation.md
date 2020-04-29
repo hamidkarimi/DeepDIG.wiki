@@ -10,7 +10,7 @@
 
 `step-size-scheduler`: The number of steps for enforcing learning rate decay (see [here](https://pytorch.org/docs/stable/_modules/torch/optim/lr_scheduler.html#StepLR))
 
-`gamma-scheduler`: decay rate of learning rate see [here](https://pytorch.org/docs/stable/_modules/torch/optim/lr_scheduler.html#StepLR))
+`gamma-scheduler`: decay rate of learning rate (see [here](https://pytorch.org/docs/stable/_modules/torch/optim/lr_scheduler.html#StepLR))
 
 `cuda`: Enter _True_ if you want to use CUDA and _False_ otherwise. The program check if cuda is available 
 
